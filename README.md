@@ -1,4 +1,4 @@
-# Enhancing Polyp Segmentation Accuracy through Frequency-Aware Augmentation and Ambiguity-Aware Learning
+# Frequency-Augmented and Uncertainty-Aware Learning for Polyp Segmentation
 
 ## Prerequisites
 
